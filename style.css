@@ -1,0 +1,219 @@
+body {
+    width: 1200px;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.ul_li {
+    display: flex;
+    gap: 20px;
+    text-decoration: none;
+    list-style: none;
+    padding-left: 0;
+}
+
+.li_ul {
+    cursor: pointer;
+}
+
+.img_logo {
+    height: 30px;
+}
+
+header {
+    padding: 250px 0;
+    text-align: center;
+    background: url(./img/head.png);
+}
+
+.head_h2 {
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 27px;
+}
+
+.btn_head {
+    cursor: pointer;
+    width: 200px;
+    height: 30px;
+    border: none;
+    border: 1px solid white;
+    color: white;
+    background: transparent;
+    font-family: Cardo;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+}
+
+#sect01 {
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.icon_part {
+    display: flex;
+    gap: 20px;
+}
+
+.img_icon {
+    width: 40px;
+    height: 40px;
+}
+
+.p_icon {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+#sect02 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img_sect02 {
+    width: 25%;
+}
+
+.all_sectpart {
+    margin: 30px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.S_part01 {
+    padding: 30px;
+    text-align: end;
+}
+
+.S_part02 {
+    padding: 30px;
+    text-align: start;
+}
+
+.h6S03text {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 32px;
+    margin: 30px 0;
+}
+
+.pStext {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    margin: 30px 0;
+}
+
+.pStext02 {
+    font-family: Roboto;
+    font-weight: 500;
+    font-style: Regular;
+    font-size: 16px;
+    margin: 30px 0;
+}
+
+.img_sect03 {
+    width: 60%;
+}
+
+#sect04 {
+    text-align: center;
+}
+
+.h2_sect04 {
+    font-family: Cardo;
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.p_sect04 {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+}
+
+.psect05 {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Italic;
+    font-size: 20px;
+}
+
+#sect05 {
+    text-align: center;
+    width: 1000px;
+    margin: auto;
+}
+
+.psect_05 {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+}
+
+#main01 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.mainpart {
+    background: #f7f7f7;
+    text-align: center;
+    padding: 5px;
+}
+
+.imgmain {
+    width: 75px;
+    height: 75px;
+}
+
+.h6_main {
+    margin: 10px 0;
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22px;
+}
+
+.p_main {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+}
+
+#main02 {
+    text-align: center;
+}
+
+.p_main02 {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+}
+
+.img_main02 {
+    width: 90%;
+}
